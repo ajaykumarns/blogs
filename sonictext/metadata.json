@@ -104,6 +104,22 @@
       ],
       "image": "/assets/images/browser-recording-launch/banner.jpg",
       "readingTime": 3
+    },
+    {
+      "slug": "android-app-launch",
+      "title": "SonicText Android App Now Available!",
+      "description": "SonicText launches on Android! Take AI-powered transcription on the go with our mobile app featuring full transcription capabilities, multiple file formats, and easy sharing.",
+      "date": "2025-04-03",
+      "author": "SonicText Team",
+      "tags": [
+        "announcement",
+        "features",
+        "transcription",
+        "android app",
+        "mobile"
+      ],
+      "image": "/assets/images/android-app-launch/banner.png",
+      "readingTime": 3
     }
   ],
   "tags": [
@@ -121,6 +137,8 @@
     "transcription",
     "tutorial",
     "updates",
-    "video to text"
+    "video to text",
+    "android app",
+    "mobile"
   ]
 }
